@@ -24,7 +24,7 @@ jobs:
       # separate checkout step: this action does it, into the place Homebrew reads taps from.
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@ceec4e8419bb3c97ce96e9dda7738499ed5f869d # 2026.11.14.1
+        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
 
       # The update script only runs when the app has a new release; a script that does not parse
       # or has lost its executable bit should fail here, not then.
