@@ -1,6 +1,6 @@
 cask "quick-access-for-bitwarden" do
-  version "0.1.1"
-  sha256 "f265a7b3113e9680d73c342256cdc1b5009a4e86a4fa0f9be8700884f5fea180"
+  version "0.2.0"
+  sha256 "38519a918ea058212a4e732acd9ae57751f2abc3d47611a74d15e445a9436a03"
 
   url "https://github.com/lifo9/quick-access-for-bitwarden/releases/download/v#{version}/Quick-Access-for-Bitwarden-#{version}.dmg"
   name "Quick Access for Bitwarden"
